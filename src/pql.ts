@@ -10,8 +10,8 @@ export class PqlCompiler {
   private plugin: Plugin | null = null;
 
   constructor() {
-    // Load WASM from extism-pql
-    const wasmPath = resolve(__dirname, "../../extism-pql/main.wasm");
+    // Load WASM from internal wasm directory
+    const wasmPath = resolve(__dirname, "../wasm/main.wasm");
     this.wasmBuffer = readFileSync(wasmPath);
   }
 
